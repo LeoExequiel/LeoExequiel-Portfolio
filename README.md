@@ -26,7 +26,7 @@ terminal you can actually type into.
 ## Live portfolio
 
 >
-> ### https://miguelcolombo.dev
+> ### https://leoarsenio.dev
 >
 
 ## Highlights
