@@ -131,12 +131,4 @@ Commands are small classes implementing `Command<Args>` (`handler` + `help`) und
 `src/components/nerv/terminal/commands/`. Write the class, then register it in the `commands`
 map in `commander.tsx` — `help` and dispatch pick it up automatically.
 
-## Contribute
 
-Want to be part of this project?
-
-Whether it's improving documentation, fixing bugs, or adding new features — your help is always
-welcome.
-
-Just fork the repo, make your changes, and open a pull request. Let's build something great
-together!
