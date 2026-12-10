@@ -38,6 +38,8 @@ export const Kicker = styled.div`
     font-size: 11px;
     letter-spacing: 0.34em;
     color: ${(p) => p.theme.colors.accent};
+    opacity: 0;
+    animation: nvHeroReveal 0.65s 0.1s ease-out forwards;
 `
 
 export const KickerRule = styled.div`
@@ -56,6 +58,8 @@ export const Title = styled.h1`
     letter-spacing: -0.02em;
     color: ${(p) => p.theme.colors.text.bright};
     text-wrap: balance;
+    opacity: 0;
+    animation: nvHeroReveal 0.75s 0.35s ease-out forwards;
 `
 
 export const Accent = styled.span`
@@ -70,6 +74,8 @@ export const Role = styled.div`
     font-size: min(3.4vw, 32px);
     letter-spacing: 0.06em;
     color: ${(p) => p.theme.colors.text.dim};
+    opacity: 0;
+    animation: nvHeroReveal 0.65s 0.65s ease-out forwards;
 `
 
 export const RoleAccent = styled.span`
@@ -83,6 +89,8 @@ export const Intro = styled.p`
     line-height: 2;
     color: ${(p) => p.theme.colors.text.bodyDim};
     text-wrap: pretty;
+    opacity: 0;
+    animation: nvHeroReveal 0.75s 0.95s ease-out forwards;
 `
 
 export const CtaRow = styled.div`
@@ -90,6 +98,8 @@ export const CtaRow = styled.div`
     flex-wrap: wrap;
     gap: 14px;
     margin-top: 38px;
+    opacity: 0;
+    animation: nvHeroReveal 0.65s 1.2s ease-out forwards;
 `
 
 export const CtaPrimary = styled.div`
@@ -118,6 +128,13 @@ export const StatsGrid = styled.div`
     margin-top: 56px;
     background: ${(p) => p.theme.colors.border.hairline};
     border: 1px solid ${(p) => p.theme.colors.border.hairline};
+    opacity: 0;
+    animation: nvHeroReveal 0.75s 1.45s ease-out forwards;
+
+    @media (prefers-reduced-motion: reduce) {
+        opacity: 1;
+        animation: none;
+    }
 `
 
 export const StatCell = styled.div`

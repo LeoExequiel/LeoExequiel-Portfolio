@@ -27,7 +27,7 @@ export function TopMenu({ t, setLang, lang }: TopMenuProps) {
       <S.Hazard />
       <S.Brand>
         <S.Spinner />
-        <S.BrandName>M. COLOMBO</S.BrandName>
+        <S.BrandName>L. ARSENIO</S.BrandName>
       </S.Brand>
       <S.Info>
         <S.Clearance>

@@ -42,9 +42,6 @@ terminal you can actually type into.
 - **Theming** — dark and light palettes, fully token-based, also persisted and read synchronously
   on first render so there is no flash of the wrong theme.
 - **CRT chrome** — scanlines, vignette and a sweeping highlight as composable effect layers.
-- **Design case study** — `/ideia` documents how the interface was designed: references, palette,
-  typography, frame anatomy, effects, components and history. It is a prototype/reference page,
-  not part of the live site.
 
 ## Stack
 
@@ -102,10 +99,8 @@ src/
     (pages)/layout.tsx       # Emotion cache + theme provider + global styles (client)
     (pages)/globals.ts       # global styles and @keyframes (nvBlink, nvSweep, ...)
     (pages)/page.tsx         # the site -> <Nerv />
-    (pages)/ideia/page.tsx   # design case study / prototype
   components/
     nerv/                    # the console: Nerv.tsx + menus, sections, terminal, effects
-    ideia/                   # case-study page: sections, specimens, small UI primitives
     bootloader/              # boot log screen
     copy.ts                  # all user-facing text, keyed by Lang ('en' | 'ja')
     themes/                  # PortfolioTheme type + dark (theme.ts) and light (light.ts)

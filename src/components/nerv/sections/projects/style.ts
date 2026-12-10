@@ -273,19 +273,9 @@ export const CardStatus = styled.span<{ status: string }>`
         font-size: 9.5px;
         letter-spacing: 0.2em;
         padding: 4px 8px;
-        color: ${
-          props.status === 'ACTIVE'
-            ? props.theme.colors.green
-            : props.status === 'STABLE'
-              ? props.theme.colors.amber
-              : props.theme.colors.danger
-        };
+        color: ${props.status.includes('COMPLETED') ? props.theme.colors.green : props.theme.colors.amber};
         border: 1px solid ${
-          props.status === 'ACTIVE'
-            ? props.theme.colors.green
-            : props.status === 'STABLE'
-              ? props.theme.colors.amber
-              : props.theme.colors.danger
+          props.status.includes('COMPLETED') ? props.theme.colors.green : props.theme.colors.amber
         };
     `}
 `
@@ -302,6 +292,17 @@ export const CardDesc = styled.div`
     line-height: 1.85;
     color: ${(p) => p.theme.colors.text.dim};
     text-wrap: pretty;
+`
+
+export const CardBullets = styled.ul`
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: ${(p) => p.theme.colors.text.dim};
 `
 
 export const CardFoot = styled.div`

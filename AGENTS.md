@@ -11,7 +11,6 @@ src/
     layout.tsx               # root <html>, fonts, metadata (server component)
     (pages)/layout.tsx       # client: Emotion cache + theme provider + global styles
     (pages)/globals.ts       # global styles and @keyframes (nvBlink, nvSweep, ...) as Emotion css
-    (pages)/ideia/page.tsx   # design reference / prototype, not part of the live site
   components/
     <feature>/<Component>.tsx + style.ts
     nerv/menus/{top,left,right}, nerv/sections/<name>, nerv/terminal, nerv/effects

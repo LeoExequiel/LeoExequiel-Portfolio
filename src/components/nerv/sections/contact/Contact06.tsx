@@ -13,18 +13,18 @@ export function Contact06({ lang, setRef }: Contact06Props) {
   const channels = [
     {
       label: c.channelLabels[0],
-      value: 'miguecolombo3@gmail.com',
-      url: 'mailto:miguecolombo3@gmail.com',
+      value: 'leoarsenio12@gmail.com',
+      url: 'mailto:leoarsenio12@gmail.com',
     },
     {
       label: c.channelLabels[1],
-      value: 'github.com/dayknightmare',
-      url: 'https://github.com/dayknightmare',
+      value: 'https://github.com/LeoExequiel',
+      url: 'https://github.com/LeoExequiel',
     },
     {
       label: c.channelLabels[2],
-      value: 'linkedin.com/in/miguelvcolombo',
-      url: 'https://www.linkedin.com/in/miguelvcolombo',
+      value: 'linkedin.com/in/leo arsenio',
+      url: 'https://www.linkedin.com/in/leoarsenio',
     },
     // { label: c.channelLabels[3], value: c.resumeValue, url: '#' },
   ]

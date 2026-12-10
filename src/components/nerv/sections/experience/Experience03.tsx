@@ -13,7 +13,7 @@ export function Experience03({ lang, setRef }: Experience03Props) {
 
   return (
     <S.Section data-screen-label="03 EXPERIENCE" ref={setRef}>
-      <SectionHeading num="03" title={c.h2exp} jp="勤務記録" />
+      <SectionHeading num="03" title={c.h2exp} jp="プロジェクト記録" />
       <S.List>
         {c.jobs.map((job) => (
           <S.Card key={job.company + job.period}>

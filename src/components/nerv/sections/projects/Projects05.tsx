@@ -9,15 +9,6 @@ type Projects05Props = {
   doorP: number
 }
 
-const REPO_NAMES = [
-  'iFood × Uber account linking',
-  'iFood × Decolar loyalty integration',
-  '1Doc analytics platform',
-  'Unides NASA hackathon',
-  'Vupy social network',
-  '1Doc mobile app',
-]
-
 const REPO_URLS = [
   'https://www.uber.com/br/pt-br/newsroom/ifood-e-uber-iniciam-parceria-que-conecta-apps-e-programas-de-fidelidade/',
   'https://institucional.ifood.com.br/releases/clube-ifood-decolar/',
@@ -25,15 +16,6 @@ const REPO_URLS = [
   '',
   '',
   'https://apps.apple.com/br/app/1doc-atendimento/id1494746128',
-]
-
-const REPO_LANGS = [
-  'Go | Java',
-  'Go | Java',
-  'Python | Apache Druid',
-  'Python',
-  'Python | Go',
-  'Flutter | Dart',
 ]
 
 const useTimer = (durationInMinutes: number) => {
@@ -79,11 +61,12 @@ export function Projects05({ lang, setRef, doorP }: Projects05Props) {
     bg: i === modeIdx ? dColor : 'transparent',
   }))
 
-  const repos = REPO_NAMES.map((n, i) => ({
+  const repos = c.repoNames.map((n, i) => ({
     unit: repoUnitLabel(lang, i),
     name: n,
     desc: c.repoDescs[i],
-    lang: REPO_LANGS[i],
+    bullets: c.repoBullets[i],
+    tags: c.repoTags[i],
     status: c.statuses[i],
     url: REPO_URLS[i],
   }))
@@ -124,18 +107,23 @@ export function Projects05({ lang, setRef, doorP }: Projects05Props) {
           <S.DoorPanel side="right" style={{ transform: `translateX(${doorShift})` }}>
             <S.Scanlines />
             <S.DoorContentRight style={{ opacity: chromeOp }}>
-              <S.SealedRow style={{ color: dColor }}>
-                <S.SealedTag style={{ border: `1px solid ${dColor}` }}>{c.sealedLabel}</S.SealedTag>
-                <S.SealedRule style={{ background: dColor }} />
-                <S.SealedJp>封鎖中</S.SealedJp>
-              </S.SealedRow>
               <S.RepoMiniGrid style={{ background: dLine, border: `1px solid ${dLine}` }}>
-                {repos.map((r) => (
-                  <S.RepoMiniRow key={r.name}>
-                    <S.RepoMiniName style={{ color: dColor }}>{r.name}</S.RepoMiniName>
-                    <S.RepoMiniLang style={{ color: dColor }}>{r.lang}</S.RepoMiniLang>
+                {c.armamentFocusDetail.map((line) => (
+                  <S.RepoMiniRow key={line}>
+                    <S.RepoMiniName style={{ color: dColor }}>{line}</S.RepoMiniName>
                   </S.RepoMiniRow>
                 ))}
+                <S.RepoMiniRow>
+                  <S.RepoMiniName style={{ color: dColor }}>{c.armamentStatus}</S.RepoMiniName>
+                </S.RepoMiniRow>
+                <S.RepoMiniRow>
+                  <S.RepoMiniName style={{ color: dColor }}>{c.armamentFocusSecondary}</S.RepoMiniName>
+                </S.RepoMiniRow>
+                <S.RepoMiniRow>
+                  <S.RepoMiniName style={{ color: dColor }}>
+                    {c.armamentStatusSecondary}
+                  </S.RepoMiniName>
+                </S.RepoMiniRow>
               </S.RepoMiniGrid>
               <S.ModeRow>
                 {modes.map((m) => (
@@ -171,9 +159,13 @@ export function Projects05({ lang, setRef, doorP }: Projects05Props) {
               </S.CardHead>
               <S.CardName>{r.name}</S.CardName>
               <S.CardDesc>{r.desc}</S.CardDesc>
+              <S.CardBullets>
+                {r.bullets.map((bullet) => (
+                  <li key={bullet}>{bullet}</li>
+                ))}
+              </S.CardBullets>
               <S.CardFoot>
-                <S.CardLang>◆ {r.lang}</S.CardLang>
-                <span>★</span>
+                <S.CardLang>{r.tags}</S.CardLang>
               </S.CardFoot>
             </S.Card>
           ))}

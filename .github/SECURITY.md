@@ -2,7 +2,7 @@
 
 ## 1. Reporting a Vulnerability
 If you discover a security vulnerability in this project (such as data exposure, authentication flaws, or code execution risks), **please do not open a public issue**.
-Instead, report it privately via email: **miguelcolombo3@gmail.com**
+Instead, report it privately via email: **leoarsenio12@gmail.com**
 
 Include:
 - A clear description of the issue

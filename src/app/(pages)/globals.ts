@@ -84,6 +84,18 @@ export const getGlobalStyles = (theme: PortfolioTheme) => css`
       transform: rotate(360deg);
     }
   }
+  @keyframes nvHeroReveal {
+    0% {
+      opacity: 0;
+      transform: translateY(18px);
+      filter: blur(4px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+  }
   @keyframes nvBar {
     0% {
       width: 12%;

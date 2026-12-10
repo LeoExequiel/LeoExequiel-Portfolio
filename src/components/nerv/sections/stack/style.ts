@@ -50,10 +50,6 @@ export const ItemHead = styled.div`
     color: ${(p) => p.theme.colors.text.strong};
 `
 
-export const ItemLevel = styled.span`
-    color: ${(p) => p.theme.colors.text.muted};
-`
-
 export const StackLine = styled.div`
     height: 3px;
     width: 100%;

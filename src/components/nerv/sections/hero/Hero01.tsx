@@ -1,6 +1,5 @@
 'use client'
 
-import { useRouter } from 'next/navigation'
 import { COPY, type Lang } from '@/components/copy'
 import * as S from './style'
 
@@ -13,7 +12,6 @@ type Hero01Props = {
 
 export function Hero01({ lang, scrollTo, setRef, setTermOpen }: Hero01Props) {
   const c = COPY[lang]
-  const router = useRouter()
 
   return (
     <S.Section data-screen-label="01 HERO" ref={setRef}>
@@ -23,12 +21,12 @@ export function Hero01({ lang, scrollTo, setRef, setTermOpen }: Hero01Props) {
         {c.kicker}
       </S.Kicker>
       <S.Title>
-        MIGUEL
+        LEO
         <br />
-        <S.Accent>COLOMBO</S.Accent>
+        <S.Accent>ARSENIO</S.Accent>
       </S.Title>
       <S.Role>
-        {c.role} — <S.RoleAccent>iFood</S.RoleAccent>
+        {c.role} — <S.RoleAccent>Technoshine</S.RoleAccent>
       </S.Role>
       <S.Intro>{c.intro}</S.Intro>
       <S.CtaRow>
@@ -37,9 +35,6 @@ export function Hero01({ lang, scrollTo, setRef, setTermOpen }: Hero01Props) {
         </S.CtaPrimary>
         <S.CtaSecondary onClick={() => setTermOpen(true)} className="nv-hover-green">
           {c.ctaTerm}
-        </S.CtaSecondary>
-        <S.CtaSecondary onClick={() => router.push('/ideia')} className="nv-hover-amber">
-          {c.ctaIdeia}
         </S.CtaSecondary>
       </S.CtaRow>
       <S.StatsGrid>

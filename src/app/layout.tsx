@@ -7,11 +7,11 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'MIGUEL COLOMBO | OPERATOR FILE | SOFTWARE ENGINEER',
+  title: 'LEO ARSENIO | OPERATOR FILE | WEB DEVELOPER',
   description:
     'Backend Developer creating robust APIs and scalable systems with modern technologies and cloud infrastructure.',
   openGraph: {
-    title: 'Miguel Colombo | Software Engineer',
+    title: 'Leo Arsenio | Web Developer',
     description:
       'Backend Developer creating robust APIs and scalable systems with modern technologies and cloud infrastructure.',
     type: 'website',
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Miguel Colombo | Backend Developer Portfolio',
+    title: 'Leo Arsenio | Web Developer Portfolio',
     description:
       'Backend Developer creating robust APIs and scalable systems with modern technologies and cloud infrastructure.',
     images: ['/banner.png'],
   },
-  authors: [{ name: 'Miguel Vieira Colombo', url: 'https://www.linkedin.com/in/miguelvcolombo/' }],
-  creator: 'Miguel Vieira Colombo',
+  authors: [{ name: 'Leo Arsenio' }],
+  creator: 'Leo Arsenio',
   category: 'Portfolio',
   icons: {
     icon: '/favicon.ico',
@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en">
       <head>
-        <title>MIGUEL COLOMBO | OPERATOR FILE | SOFTWARE ENGINEER</title>
+        <title>LEO ARSENIO | OPERATOR FILE | WEB DEVELOPER</title>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link

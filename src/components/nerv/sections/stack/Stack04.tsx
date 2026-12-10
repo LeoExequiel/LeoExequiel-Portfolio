@@ -14,54 +14,41 @@ export function Stack04({ lang, setRef }: Stack04Props) {
   const stack = [
     {
       name: c.stackNames[0],
-      code: 'LNG',
+      code: '01',
       items: [
-        { n: 'Python', lv: 95 },
-        { n: 'Go', lv: 90 },
-        { n: 'TypeScript / Node', lv: 82 },
-        { n: 'Rust', lv: 78 },
-        { n: 'Java', lv: 75 },
-        { n: 'Kotlin', lv: 75 },
-        { n: 'Dart / Flutter', lv: 70 },
+        { n: 'Website Layout Design', lv: 50 },
+        { n: 'UI Design Concepts', lv: 50 },
+        { n: 'Landing Page Design', lv: 50 },
+        { n: 'Visual Design', lv: 50 },
       ],
     },
     {
       name: c.stackNames[1],
-      code: 'DAT',
+      code: '02',
       items: [
-        { n: 'PostgreSQL', lv: 93 },
-        { n: 'MySQL', lv: 88 },
-        { n: 'Redis', lv: 86 },
-        { n: 'Apache Druid', lv: 78 },
-        { n: 'Clickhouse', lv: 78 },
-        { n: 'Kafka', lv: 72 },
-        { n: 'DynamoDB', lv: 65 },
+        { n: 'Threat Identification', lv: 50 },
+        { n: 'Malware Awareness', lv: 50 },
+        { n: 'XWorm Malware Analysis', lv: 60 },
+        { n: 'Defensive Security', lv: 50 },
+        { n: 'Threat Detection & Response', lv: 50 },
       ],
     },
     {
       name: c.stackNames[2],
-      code: 'PLT',
+      code: '03',
       items: [
-        { n: 'Docker', lv: 96 },
-        { n: 'Nginx', lv: 89 },
-        { n: 'Terraform / Terragrunt', lv: 88 },
-        { n: 'CI/CD', lv: 85 },
-        { n: 'AWS', lv: 82 },
-        { n: 'Kong GW', lv: 80 },
-        { n: 'Kubernetes', lv: 75 },
+        { n: 'Figma', lv: 65 },
+        { n: 'Canva', lv: 65 },
       ],
     },
     {
       name: c.stackNames[3],
-      code: 'OBS',
+      code: '04',
       items: [
-        { n: 'OAuth2', lv: 93 },
-        { n: 'OIDC', lv: 90 },
-        { n: 'Slack', lv: 90 },
-        { n: 'New Realic', lv: 87 },
-        { n: 'Sentry', lv: 83 },
-        { n: 'Datadog', lv: 78 },
-        { n: 'MCP & agents', lv: 70 },
+        { n: 'AI Assistant Feature Planning', lv: 55 },
+        { n: 'Website Enhancement Planning', lv: 55 },
+        { n: 'HR Recruitment & Onboarding System', lv: 55 },
+        { n: 'Project Documentation', lv: 55 },
       ],
     },
   ]
@@ -82,7 +69,6 @@ export function Stack04({ lang, setRef }: Stack04Props) {
                 <div key={it.n}>
                   <S.ItemHead>
                     <span>{it.n}</span>
-                    <S.ItemLevel>{it.lv}%</S.ItemLevel>
                   </S.ItemHead>
                   <S.StackLine>
                     <S.StackLineColor lv={it.lv}></S.StackLineColor>
